@@ -3,15 +3,14 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    filter: brightness(0.6);
 }
 
 h1 {
-color: lime;
+color: red;
 margin-left: 75px;
 }  
 
 p {
-color: lime;
+color: red;
 margin-left: 25px;
 }
